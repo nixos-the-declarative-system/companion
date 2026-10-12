@@ -25,4 +25,7 @@ final: prev: {
       hash = "sha256-jq74hAlDGhkKHKkiLezAwnR0UDKc7Ydt3KYdMajagz4=";
     };
   });
+
+  # sentinelle, the vendor's binary — repaired at build time
+  sentinelle = final.callPackage ../packages/sentinelle.nix { };
 }
